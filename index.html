@@ -664,12 +664,7 @@ document.querySelectorAll('.sk-tab').forEach(b=>b.addEventListener('click',()=>{
 }));
 
 // cursor
-const cur=document.getElementById('cur');
-addEventListener('mousemove',e=>{cur.style.opacity=1;cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px'});
-document.querySelectorAll('a,button,.tile,.svc,.tag').forEach(el=>{
-  el.addEventListener('mouseenter',()=>cur.classList.add('on'));
-  el.addEventListener('mouseleave',()=>cur.classList.remove('on'));
-});
+
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
